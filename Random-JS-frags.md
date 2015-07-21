@@ -28,3 +28,15 @@
     
     "wonderful day".substring(3, 7) 
 	zero position is a point on string, so console.log("derf")
+
+**MORE IF/ELSE**
+
+    success = 4;
+    if (success > 3)
+    {
+    console.log("I finished my first course!")
+    }
+    else
+    {
+    console.log("What am I even doing...")    
+        }
