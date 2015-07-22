@@ -5,4 +5,4 @@
     console.log(val);
      };
 
-divideByThree(.2);
+      divideByThree(.2);
