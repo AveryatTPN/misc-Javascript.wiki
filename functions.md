@@ -9,8 +9,8 @@
 
 **Call Name function**
 
-var name = prompt("What's your name?")
-var greeting = function (name) {
+    var name = prompt("What's your name?")
+    var greeting = function (name) {
     console.log("Great to see you," + " " + name);
-};
-greeting(name)
+    };
+    greeting(name)
